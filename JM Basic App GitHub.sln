@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "JM Basic App GitHub", "JM Basic App GitHub\JM Basic App GitHub.csproj", "{7F851D94-59F0-49B5-A294-CD3E026E7F5A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "JM_Basic_App_Core.Tests’", "JM_Basic_App_Core.Tests’\JM_Basic_App_Core.Tests’.csproj", "{43CA34DD-D567-4889-BBBE-126516F93DFE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7F851D94-59F0-49B5-A294-CD3E026E7F5A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7F851D94-59F0-49B5-A294-CD3E026E7F5A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7F851D94-59F0-49B5-A294-CD3E026E7F5A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7F851D94-59F0-49B5-A294-CD3E026E7F5A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{43CA34DD-D567-4889-BBBE-126516F93DFE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{43CA34DD-D567-4889-BBBE-126516F93DFE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{43CA34DD-D567-4889-BBBE-126516F93DFE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{43CA34DD-D567-4889-BBBE-126516F93DFE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4FDA14FE-0A29-4F75-A662-92B670D6B703}
+	EndGlobalSection
+EndGlobal
